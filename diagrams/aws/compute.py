@@ -20,6 +20,10 @@ class Batch(_Compute):
     _icon = "batch.png"
 
 
+class Bottlerocket(_Compute):
+    _icon = "bottlerocket.png"
+
+
 class ComputeOptimizer(_Compute):
     _icon = "compute-optimizer.png"
 
@@ -28,12 +32,20 @@ class Compute(_Compute):
     _icon = "compute.png"
 
 
+class Dcv(_Compute):
+    _icon = "dcv.png"
+
+
 class EC2Ami(_Compute):
     _icon = "ec2-ami.png"
 
 
 class EC2AutoScaling(_Compute):
     _icon = "ec2-auto-scaling.png"
+
+
+class EC2AWSMicroserviceExtractorForDotNet(_Compute):
+    _icon = "ec2-aws-microservice-extractor-for-dot-net.png"
 
 
 class EC2ContainerRegistryImage(_Compute):
@@ -48,12 +60,20 @@ class EC2ContainerRegistry(_Compute):
     _icon = "ec2-container-registry.png"
 
 
+class EC2DbInstance(_Compute):
+    _icon = "ec2-db-instance.png"
+
+
 class EC2ElasticIpAddress(_Compute):
     _icon = "ec2-elastic-ip-address.png"
 
 
 class EC2ImageBuilder(_Compute):
     _icon = "ec2-image-builder.png"
+
+
+class EC2InstanceWithCloudwatch(_Compute):
+    _icon = "ec2-instance-with-cloudwatch.png"
 
 
 class EC2Instance(_Compute):
@@ -76,6 +96,18 @@ class EC2(_Compute):
     _icon = "ec2.png"
 
 
+class EcsAnywhere(_Compute):
+    _icon = "ecs-anywhere.png"
+
+
+class EksAnywhere(_Compute):
+    _icon = "eks-anywhere.png"
+
+
+class EksDistro(_Compute):
+    _icon = "eks-distro.png"
+
+
 class ElasticBeanstalkApplication(_Compute):
     _icon = "elastic-beanstalk-application.png"
 
@@ -88,8 +120,40 @@ class ElasticBeanstalk(_Compute):
     _icon = "elastic-beanstalk.png"
 
 
+class ElasticContainerRegistryImage(_Compute):
+    _icon = "elastic-container-registry-image.png"
+
+
+class ElasticContainerRegistryRegistry(_Compute):
+    _icon = "elastic-container-registry-registry.png"
+
+
+class ElasticContainerRegistry(_Compute):
+    _icon = "elastic-container-registry.png"
+
+
+class ElasticContainerServiceContainer1(_Compute):
+    _icon = "elastic-container-service-container-1.png"
+
+
+class ElasticContainerServiceContainer2(_Compute):
+    _icon = "elastic-container-service-container-2.png"
+
+
+class ElasticContainerServiceContainer3(_Compute):
+    _icon = "elastic-container-service-container-3.png"
+
+
 class ElasticContainerServiceContainer(_Compute):
     _icon = "elastic-container-service-container.png"
+
+
+class ElasticContainerServiceCopiiotCli(_Compute):
+    _icon = "elastic-container-service-copiiot-cli.png"
+
+
+class ElasticContainerServiceEcsServiceConnect(_Compute):
+    _icon = "elastic-container-service-ecs-service-connect.png"
 
 
 class ElasticContainerServiceServiceConnect(_Compute):
@@ -108,8 +172,20 @@ class ElasticContainerService(_Compute):
     _icon = "elastic-container-service.png"
 
 
+class ElasticFabricAdapter(_Compute):
+    _icon = "elastic-fabric-adapter.png"
+
+
+class ElasticKubernetesServiceEksOnOutposts(_Compute):
+    _icon = "elastic-kubernetes-service-eks-on-outposts.png"
+
+
 class ElasticKubernetesService(_Compute):
     _icon = "elastic-kubernetes-service.png"
+
+
+class ElasticVmwareService(_Compute):
+    _icon = "elastic-vmware-service.png"
 
 
 class Fargate(_Compute):
@@ -124,6 +200,10 @@ class Lambda(_Compute):
     _icon = "lambda.png"
 
 
+class LightsailForResearch(_Compute):
+    _icon = "lightsail-for-research.png"
+
+
 class Lightsail(_Compute):
     _icon = "lightsail.png"
 
@@ -132,12 +212,44 @@ class LocalZones(_Compute):
     _icon = "local-zones.png"
 
 
+class NitroEnclaves(_Compute):
+    _icon = "nitro-enclaves.png"
+
+
+class OutpostsFamily(_Compute):
+    _icon = "outposts-family.png"
+
+
+class OutpostsRack(_Compute):
+    _icon = "outposts-rack.png"
+
+
+class OutpostsServers(_Compute):
+    _icon = "outposts-servers.png"
+
+
 class Outposts(_Compute):
     _icon = "outposts.png"
 
 
+class ParallelCluster(_Compute):
+    _icon = "parallel-cluster.png"
+
+
+class ParallelComputingService(_Compute):
+    _icon = "parallel-computing-service.png"
+
+
+class RedHatOpenshiftServiceOnAWS(_Compute):
+    _icon = "red-hat-openshift-service-on-aws.png"
+
+
 class ServerlessApplicationRepository(_Compute):
     _icon = "serverless-application-repository.png"
+
+
+class SimspaceWeaver(_Compute):
+    _icon = "simspace-weaver.png"
 
 
 class ThinkboxDeadline(_Compute):
