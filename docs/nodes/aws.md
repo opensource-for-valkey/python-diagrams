@@ -146,17 +146,26 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/compute/batch.png" alt="Batch" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.Batch**
 
+<img width="30" src="/img/resources/aws/compute/bottlerocket.png" alt="Bottlerocket" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.Bottlerocket**
+
 <img width="30" src="/img/resources/aws/compute/compute-optimizer.png" alt="ComputeOptimizer" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ComputeOptimizer**
 
 <img width="30" src="/img/resources/aws/compute/compute.png" alt="Compute" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.Compute**
 
+<img width="30" src="/img/resources/aws/compute/dcv.png" alt="Dcv" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.Dcv**
+
 <img width="30" src="/img/resources/aws/compute/ec2-ami.png" alt="EC2Ami" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2Ami**, **AMI** (alias)
 
 <img width="30" src="/img/resources/aws/compute/ec2-auto-scaling.png" alt="EC2AutoScaling" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2AutoScaling**
+
+<img width="30" src="/img/resources/aws/compute/ec2-aws-microservice-extractor-for-dot-net.png" alt="EC2AWSMicroserviceExtractorForDotNet" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.EC2AWSMicroserviceExtractorForDotNet**
 
 <img width="30" src="/img/resources/aws/compute/ec2-container-registry-image.png" alt="EC2ContainerRegistryImage" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2ContainerRegistryImage**
@@ -167,11 +176,17 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/compute/ec2-container-registry.png" alt="EC2ContainerRegistry" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2ContainerRegistry**, **ECR** (alias)
 
+<img width="30" src="/img/resources/aws/compute/ec2-db-instance.png" alt="EC2DbInstance" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.EC2DbInstance**
+
 <img width="30" src="/img/resources/aws/compute/ec2-elastic-ip-address.png" alt="EC2ElasticIpAddress" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2ElasticIpAddress**
 
 <img width="30" src="/img/resources/aws/compute/ec2-image-builder.png" alt="EC2ImageBuilder" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2ImageBuilder**
+
+<img width="30" src="/img/resources/aws/compute/ec2-instance-with-cloudwatch.png" alt="EC2InstanceWithCloudwatch" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.EC2InstanceWithCloudwatch**
 
 <img width="30" src="/img/resources/aws/compute/ec2-instance.png" alt="EC2Instance" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2Instance**
@@ -188,6 +203,15 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/compute/ec2.png" alt="EC2" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.EC2**
 
+<img width="30" src="/img/resources/aws/compute/ecs-anywhere.png" alt="EcsAnywhere" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.EcsAnywhere**
+
+<img width="30" src="/img/resources/aws/compute/eks-anywhere.png" alt="EksAnywhere" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.EksAnywhere**
+
+<img width="30" src="/img/resources/aws/compute/eks-distro.png" alt="EksDistro" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.EksDistro**
+
 <img width="30" src="/img/resources/aws/compute/elastic-beanstalk-application.png" alt="ElasticBeanstalkApplication" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ElasticBeanstalkApplication**
 
@@ -197,8 +221,32 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/compute/elastic-beanstalk.png" alt="ElasticBeanstalk" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ElasticBeanstalk**, **EB** (alias)
 
+<img width="30" src="/img/resources/aws/compute/elastic-container-registry-image.png" alt="ElasticContainerRegistryImage" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerRegistryImage**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-registry-registry.png" alt="ElasticContainerRegistryRegistry" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerRegistryRegistry**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-registry.png" alt="ElasticContainerRegistry" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerRegistry**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-service-container-1.png" alt="ElasticContainerServiceContainer1" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerServiceContainer1**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-service-container-2.png" alt="ElasticContainerServiceContainer2" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerServiceContainer2**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-service-container-3.png" alt="ElasticContainerServiceContainer3" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerServiceContainer3**
+
 <img width="30" src="/img/resources/aws/compute/elastic-container-service-container.png" alt="ElasticContainerServiceContainer" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ElasticContainerServiceContainer**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-service-copiiot-cli.png" alt="ElasticContainerServiceCopiiotCli" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerServiceCopiiotCli**
+
+<img width="30" src="/img/resources/aws/compute/elastic-container-service-ecs-service-connect.png" alt="ElasticContainerServiceEcsServiceConnect" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticContainerServiceEcsServiceConnect**
 
 <img width="30" src="/img/resources/aws/compute/elastic-container-service-service-connect.png" alt="ElasticContainerServiceServiceConnect" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ElasticContainerServiceServiceConnect**
@@ -212,8 +260,17 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/compute/elastic-container-service.png" alt="ElasticContainerService" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ElasticContainerService**, **ECS** (alias)
 
+<img width="30" src="/img/resources/aws/compute/elastic-fabric-adapter.png" alt="ElasticFabricAdapter" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticFabricAdapter**
+
+<img width="30" src="/img/resources/aws/compute/elastic-kubernetes-service-eks-on-outposts.png" alt="ElasticKubernetesServiceEksOnOutposts" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticKubernetesServiceEksOnOutposts**
+
 <img width="30" src="/img/resources/aws/compute/elastic-kubernetes-service.png" alt="ElasticKubernetesService" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ElasticKubernetesService**, **EKS** (alias)
+
+<img width="30" src="/img/resources/aws/compute/elastic-vmware-service.png" alt="ElasticVmwareService" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ElasticVmwareService**
 
 <img width="30" src="/img/resources/aws/compute/fargate.png" alt="Fargate" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.Fargate**
@@ -224,17 +281,44 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/compute/lambda.png" alt="Lambda" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.Lambda**
 
+<img width="30" src="/img/resources/aws/compute/lightsail-for-research.png" alt="LightsailForResearch" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.LightsailForResearch**
+
 <img width="30" src="/img/resources/aws/compute/lightsail.png" alt="Lightsail" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.Lightsail**
 
 <img width="30" src="/img/resources/aws/compute/local-zones.png" alt="LocalZones" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.LocalZones**
 
+<img width="30" src="/img/resources/aws/compute/nitro-enclaves.png" alt="NitroEnclaves" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.NitroEnclaves**
+
+<img width="30" src="/img/resources/aws/compute/outposts-family.png" alt="OutpostsFamily" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.OutpostsFamily**
+
+<img width="30" src="/img/resources/aws/compute/outposts-rack.png" alt="OutpostsRack" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.OutpostsRack**
+
+<img width="30" src="/img/resources/aws/compute/outposts-servers.png" alt="OutpostsServers" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.OutpostsServers**
+
 <img width="30" src="/img/resources/aws/compute/outposts.png" alt="Outposts" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.Outposts**
 
+<img width="30" src="/img/resources/aws/compute/parallel-cluster.png" alt="ParallelCluster" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ParallelCluster**
+
+<img width="30" src="/img/resources/aws/compute/parallel-computing-service.png" alt="ParallelComputingService" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.ParallelComputingService**
+
+<img width="30" src="/img/resources/aws/compute/red-hat-openshift-service-on-aws.png" alt="RedHatOpenshiftServiceOnAWS" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.RedHatOpenshiftServiceOnAWS**
+
 <img width="30" src="/img/resources/aws/compute/serverless-application-repository.png" alt="ServerlessApplicationRepository" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ServerlessApplicationRepository**, **SAR** (alias)
+
+<img width="30" src="/img/resources/aws/compute/simspace-weaver.png" alt="SimspaceWeaver" style="float: left; padding-right: 5px;" >
+**diagrams.aws.compute.SimspaceWeaver**
 
 <img width="30" src="/img/resources/aws/compute/thinkbox-deadline.png" alt="ThinkboxDeadline" style="float: left; padding-right: 5px;" >
 **diagrams.aws.compute.ThinkboxDeadline**
