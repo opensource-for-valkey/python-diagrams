@@ -293,6 +293,9 @@ Node classes list of the aws provider.
 <img width="30" src="/img/resources/aws/database/aurora-amazon-rds-instance-alternate.png" alt="AuroraAmazonRDSInstanceAlternate" style="float: left; padding-right: 5px;" >
 **diagrams.aws.database.AuroraAmazonRDSInstanceAlternate**
 
+<img width="30" src="/img/resources/aws/database/aurora-amazon-rds-instance-aternate.png" alt="AuroraAmazonRDSInstanceAternate" style="float: left; padding-right: 5px;" >
+**diagrams.aws.database.AuroraAmazonRDSInstanceAternate**
+
 <img width="30" src="/img/resources/aws/database/aurora-amazon-rds-instance.png" alt="AuroraAmazonRDSInstance" style="float: left; padding-right: 5px;" >
 **diagrams.aws.database.AuroraAmazonRDSInstance**
 

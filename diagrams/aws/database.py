@@ -16,6 +16,10 @@ class AuroraAmazonRDSInstanceAlternate(_Database):
     _icon = "aurora-amazon-rds-instance-alternate.png"
 
 
+class AuroraAmazonRDSInstanceAternate(_Database):
+    _icon = "aurora-amazon-rds-instance-aternate.png"
+
+
 class AuroraAmazonRDSInstance(_Database):
     _icon = "aurora-amazon-rds-instance.png"
 
